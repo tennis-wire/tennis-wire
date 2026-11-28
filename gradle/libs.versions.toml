@@ -1,8 +1,8 @@
 [versions]
 aws-sdk = "2.55.11"
-spring-boot = "4.1.1"
+spring-boot = "4.2.0"
 spring-dependency-management = "1.1.7"
-spring-cloud = "2025.1.4"
+spring-cloud = "2026.0.0"
 spotbugs-plugin = "6.5.12"
 spotbugs = "4.10.4"
 spotless = "8.12.0"
