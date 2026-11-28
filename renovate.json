@@ -20,6 +20,15 @@
     },
     "packageRules": [
         {
+            "description": "A Spring Cloud train targets one Spring Boot minor (Boot 4.2 needs Cloud 2026.0); bump them in one PR, Cloud majors included",
+            "matchPackageNames": [
+                "org.springframework.boot:*",
+                "org.springframework.cloud:spring-cloud-dependencies"
+            ],
+            "groupName": "spring boot and cloud",
+            "separateMajorMinor": false
+        },
+        {
             "description": "MinIO CE is archived; the pinned digest is final by design",
             "matchDatasources": ["docker"],
             "matchPackageNames": ["minio/minio", "minio/mc"],
