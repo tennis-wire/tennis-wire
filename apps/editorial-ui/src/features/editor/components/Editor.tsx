@@ -15,6 +15,7 @@ import { ImageLinkDialog } from './ImageLinkDialog.tsx'
 import { CopyPicturesDialog } from './CopyPicturesDialog.tsx'
 import { EditorContentArea } from './EditorContentArea.tsx'
 import { EditorStatusBar } from './EditorStatusBar.tsx'
+import Wordmark from './Wordmark.tsx'
 
 import { useArticleSession, type Mode } from '../hooks/useArticleSession'
 import { useDragHighlight } from '../hooks/useDragHighlight'
@@ -177,31 +178,8 @@ export default function Editor({ articleId, sessionKey, sub }: Props) {
                                     <ArrowBack fontSize="small" />
                                 </IconButton>
                             </Tooltip>
-                            <Box
-                                component="span"
-                                sx={{
-                                    fontFamily: 'var(--tw-font-display)',
-                                    fontSize: '1.4rem',
-                                    fontWeight: 700,
-                                    color: colors.primary,
-                                    display: 'flex',
-                                    alignItems: 'center',
-                                    gap: 1,
-                                }}
-                            >
-                                <>
-                                    <Box
-                                        component="img"
-                                        src="/logo.svg"
-                                        alt=""
-                                        sx={{
-                                            height: 26,
-                                            width: 26,
-                                            objectFit: 'contain',
-                                        }}
-                                    />
-                                    Tennis Wire
-                                </>
+                            <Box component="span" sx={{ display: 'flex', color: colors.text }}>
+                                <Wordmark height={40} />
                             </Box>
                             <Box
                                 component="span"
