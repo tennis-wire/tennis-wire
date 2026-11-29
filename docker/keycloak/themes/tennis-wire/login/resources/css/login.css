@@ -161,11 +161,16 @@ textarea {
 }
 
 .tw-wordmark {
-    font-family: var(--tw-font-display);
-    font-size: 26px;
-    font-weight: 700;
-    line-height: 1.1;
+    display: block;
+    flex-shrink: 0;
     color: inherit;
+}
+
+.tw-wordmark svg {
+    display: block;
+    height: 64px;
+    width: auto;
+    aspect-ratio: 2883 / 1323;
 }
 
 .tw-brand .tw-wordmark,
@@ -204,8 +209,7 @@ textarea {
 }
 
 .tw-benefits .tw-wordmark {
-    font-size: 24px;
-    color: var(--tw-primary);
+    color: var(--tw-text);
 }
 
 .tw-benefits-back {
@@ -729,8 +733,8 @@ a.tw-social-tile:hover {
         padding: 16px 20px;
     }
 
-    .tw-brand .tw-wordmark {
-        font-size: 22px;
+    .tw-brand .tw-wordmark svg {
+        height: 44px;
     }
 
     .tw-brand-space,
