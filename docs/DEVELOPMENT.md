@@ -420,6 +420,9 @@ the panel with what an account gives), `login.ftl` and `login-verify-email.ftl`.
   Keycloak's own Russian are overridden in `messages_ru.properties`.
 - "Back to the site" and the wordmark link to the client's `baseUrl`, set for
   `public-web` and `editorial-ui`; a client without one gets neither link.
+- The wordmark (`tw.ftl`) is a copy of `apps/public-web/components/Wordmark.tsx`
+  and the favicons in `resources/img` are copies of
+  `apps/editorial-ui/public/favicon*`: a new logo or icon goes here too.
 - The Telegram tile is drawn as "coming" until the realm has an identity
   provider with the alias `telegram`; then it is a real button, with no change
   to the theme.
