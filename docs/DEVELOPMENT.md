@@ -833,6 +833,10 @@ Supply chain:
   token in `.git/config`.
 - Actions are pinned to a commit, with the version in a comment. Renovate
   (`helpers:pinGitHubActionDigests`) keeps both current.
+- Renovate looks up Maven versions in Maven Central and in Google's unofficial
+  mirror of it, because Mend's shared IPs get 429 from Central. The mirror only
+  suggests version numbers: Gradle and CI fetch artifacts from Central alone, so
+  a version that is not there fails the build.
 - `dependency-review` fails a pull request that adds a dependency with a known
   high or critical advisory. It sees npm and Python lock files; Java only as far
   as `java-dependency-graph` has submitted it from `main`, so a Java dependency
