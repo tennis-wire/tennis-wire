@@ -20,8 +20,9 @@
     },
     "packageRules": [
         {
-            "description": "Mend's shared IPs get 429 from Maven Central, and one failed lookup freezes every group branch; with the mirror listed too, a lookup fails only if both registries fail",
+            "description": "Mend's shared IPs get 429 from Maven Central, and one failed lookup freezes every group branch; with the mirror listed too, a lookup fails only if both registries fail. Gradle plugins are maven deps too, but live on the Plugin Portal: leave their registry alone",
             "matchDatasources": ["maven"],
+            "matchDepTypes": ["!plugin"],
             "registryUrls": [
                 "https://maven-central.storage-download.googleapis.com/maven2",
                 "https://repo.maven.apache.org/maven2"
