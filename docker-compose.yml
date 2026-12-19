@@ -18,7 +18,7 @@ services:
   # One instance, one database + one role per service.
   # See docker/postgres/init/01-create-databases.sh
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: tw-postgres
     ports:
       - "127.0.0.1:5432:5432"
